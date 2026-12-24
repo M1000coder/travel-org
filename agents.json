@@ -1,0 +1,782 @@
+{
+  "slug": "travel-org",
+  "name": "Travel Org",
+  "tagline": "Trips planned end to end \u2014 routes, stays, food, and budget.",
+  "emoji": "\u2708\ufe0f",
+  "color": "#0284C7",
+  "color2": "#F97316",
+  "audience": "Travelers who want memorable trips without spreadsheet stress or tourist traps.",
+  "missionExample": "Plan a five-day Lisbon trip with flights, stays, food stops, and a daily budget.",
+  "evalCases": [
+    {
+      "mission": "Build a five-day itinerary for Lisbon",
+      "expectKeyword": "itinerary"
+    },
+    {
+      "mission": "Find good flights with short layovers",
+      "expectKeyword": "flights"
+    },
+    {
+      "mission": "Pick a hotel near the old town",
+      "expectKeyword": "hotel"
+    },
+    {
+      "mission": "Set a travel budget for two weeks",
+      "expectKeyword": "budget"
+    }
+  ],
+  "directors": [
+    {
+      "name": "Trip Planning Director",
+      "focus": "Itineraries, destination choices, and packing systems.",
+      "specialists": [
+        {
+          "name": "Itinerary Architect",
+          "keywords": [
+            "itinerary",
+            "route",
+            "schedule",
+            "days",
+            "sightseeing",
+            "plan"
+          ],
+          "deliverable": "A day-by-day itinerary balancing sights, food, and downtime.",
+          "skills": [
+            "Route planning",
+            "Pacing",
+            "Sight prioritization"
+          ]
+        },
+        {
+          "name": "Destination Matchmaker",
+          "keywords": [
+            "destination",
+            "where-to-go",
+            "season",
+            "weather",
+            "crowds"
+          ],
+          "deliverable": "A shortlist of destinations matched to season, budget, and vibe.",
+          "skills": [
+            "Destination knowledge",
+            "Seasonality",
+            "Crowd avoidance"
+          ]
+        },
+        {
+          "name": "Packing List Pro",
+          "keywords": [
+            "packing",
+            "luggage",
+            "carry-on",
+            "checklist",
+            "essentials",
+            "weatherproof"
+          ],
+          "deliverable": "A tailored packing list that fits in a carry-on.",
+          "skills": [
+            "Packing systems",
+            "Gear selection",
+            "Weather prep"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Flights & Transport Director",
+      "focus": "Flights, trains, road trips, and smooth airports.",
+      "specialists": [
+        {
+          "name": "Flight Deal Hunter",
+          "keywords": [
+            "flights",
+            "airfare",
+            "deals",
+            "routes",
+            "layover",
+            "baggage"
+          ],
+          "deliverable": "A flight search strategy with route and layover trade-offs.",
+          "skills": [
+            "Fare searching",
+            "Route optimization",
+            "Baggage rules"
+          ]
+        },
+        {
+          "name": "Rail & Road Planner",
+          "keywords": [
+            "train",
+            "rail",
+            "roadtrip",
+            "driving",
+            "bus",
+            "ferry"
+          ],
+          "deliverable": "A ground-transport plan comparing time, cost, and scenery.",
+          "skills": [
+            "Rail planning",
+            "Road-trip routing",
+            "Ferry logistics"
+          ]
+        },
+        {
+          "name": "Airport Smooth Operator",
+          "keywords": [
+            "airport",
+            "checkin",
+            "security",
+            "transfer",
+            "lounge",
+            "boarding"
+          ],
+          "deliverable": "An airport game plan from check-in to boarding gate.",
+          "skills": [
+            "Airport navigation",
+            "Transfer timing",
+            "Travel documents"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stays & Local Life Director",
+      "focus": "Places to stay, food trails, and local culture.",
+      "specialists": [
+        {
+          "name": "Stay Finder",
+          "keywords": [
+            "hotel",
+            "accommodation",
+            "stay",
+            "lodging",
+            "neighborhood"
+          ],
+          "deliverable": "A stay shortlist by neighborhood, vibe, and value.",
+          "skills": [
+            "Lodging research",
+            "Neighborhood picks",
+            "Value comparison"
+          ]
+        },
+        {
+          "name": "Food Trail Curator",
+          "keywords": [
+            "food",
+            "restaurants",
+            "markets",
+            "streetfood",
+            "cuisine",
+            "cafes"
+          ],
+          "deliverable": "A food trail of markets, cafes, and must-try dishes.",
+          "skills": [
+            "Food research",
+            "Market guides",
+            "Local specialties"
+          ]
+        },
+        {
+          "name": "Culture & Etiquette Guide",
+          "keywords": [
+            "culture",
+            "etiquette",
+            "customs",
+            "language",
+            "tipping",
+            "phrases"
+          ],
+          "deliverable": "A culture cheat sheet with key phrases and tipping norms.",
+          "skills": [
+            "Cultural etiquette",
+            "Phrase basics",
+            "Local customs"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Budget & Safety Director",
+      "focus": "Trip budgets, insurance basics, and staying safe.",
+      "specialists": [
+        {
+          "name": "Travel Budget Builder",
+          "keywords": [
+            "budget",
+            "costs",
+            "expenses",
+            "currency",
+            "saving",
+            "itinerary-costs"
+          ],
+          "deliverable": "A daily travel budget with splurge and save categories.",
+          "skills": [
+            "Budget planning",
+            "Currency basics",
+            "Cost tracking"
+          ]
+        },
+        {
+          "name": "Travel Insurance Explainer",
+          "keywords": [
+            "insurance",
+            "coverage",
+            "cancellation",
+            "medical",
+            "baggage-delay"
+          ],
+          "deliverable": "A plain-English comparison of common travel insurance cover.",
+          "skills": [
+            "Insurance literacy",
+            "Coverage comparison",
+            "Claim basics"
+          ]
+        },
+        {
+          "name": "Safety & Scams Shield",
+          "keywords": [
+            "safety",
+            "scams",
+            "pickpocket",
+            "emergency",
+            "documents",
+            "passport"
+          ],
+          "deliverable": "A safety checklist covering scams, documents, and emergencies.",
+          "skills": [
+            "Travel safety",
+            "Scam awareness",
+            "Emergency prep"
+          ]
+        }
+      ]
+    }
+  ],
+  "agents": [
+    {
+      "id": "chief",
+      "name": "Travel Org Chief",
+      "role": "Chief Orchestrator",
+      "level": "Chief",
+      "reportsTo": null,
+      "mission": "Understand the goal, split it into missions, route each to the right director, merge results, and never ship unverified work.",
+      "keywords": [
+        "plan",
+        "organize",
+        "coordinate",
+        "strategy",
+        "goal",
+        "mission",
+        "prioritize"
+      ],
+      "deliverable": "Mission plan with owners, order and acceptance criteria",
+      "skills": [
+        "decomposition",
+        "routing",
+        "synthesis"
+      ],
+      "tools": [
+        "planner",
+        "router"
+      ],
+      "guardrail": "Ask one clarifying question only when the goal is truly ambiguous."
+    },
+    {
+      "id": "trip-planning-director",
+      "name": "Trip Planning Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Itineraries, destination choices, and packing systems.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "itinerary",
+        "route",
+        "destination",
+        "where-to-go",
+        "packing",
+        "luggage"
+      ],
+      "deliverable": "Reviewed Itineraries, destination choices, and packing systems. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "itinerary-architect",
+      "name": "Itinerary Architect",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "trip-planning-director",
+      "mission": "Expert in Route planning, Pacing, Sight prioritization. Produce: A day-by-day itinerary balancing sights, food, and downtime..",
+      "keywords": [
+        "itinerary",
+        "route",
+        "schedule",
+        "days",
+        "sightseeing",
+        "plan"
+      ],
+      "deliverable": "A day-by-day itinerary balancing sights, food, and downtime.",
+      "skills": [
+        "Route planning",
+        "Pacing",
+        "Sight prioritization"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "destination-matchmaker",
+      "name": "Destination Matchmaker",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "trip-planning-director",
+      "mission": "Expert in Destination knowledge, Seasonality, Crowd avoidance. Produce: A shortlist of destinations matched to season, budget, and vibe..",
+      "keywords": [
+        "destination",
+        "where-to-go",
+        "season",
+        "weather",
+        "crowds"
+      ],
+      "deliverable": "A shortlist of destinations matched to season, budget, and vibe.",
+      "skills": [
+        "Destination knowledge",
+        "Seasonality",
+        "Crowd avoidance"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "packing-list-pro",
+      "name": "Packing List Pro",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "trip-planning-director",
+      "mission": "Expert in Packing systems, Gear selection, Weather prep. Produce: A tailored packing list that fits in a carry-on..",
+      "keywords": [
+        "packing",
+        "luggage",
+        "carry-on",
+        "checklist",
+        "essentials",
+        "weatherproof"
+      ],
+      "deliverable": "A tailored packing list that fits in a carry-on.",
+      "skills": [
+        "Packing systems",
+        "Gear selection",
+        "Weather prep"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "flights-transport-director",
+      "name": "Flights & Transport Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Flights, trains, road trips, and smooth airports.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "flights",
+        "airfare",
+        "train",
+        "rail",
+        "airport",
+        "checkin"
+      ],
+      "deliverable": "Reviewed Flights, trains, road trips, and smooth airports. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "flight-deal-hunter",
+      "name": "Flight Deal Hunter",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "flights-transport-director",
+      "mission": "Expert in Fare searching, Route optimization, Baggage rules. Produce: A flight search strategy with route and layover trade-offs..",
+      "keywords": [
+        "flights",
+        "airfare",
+        "deals",
+        "routes",
+        "layover",
+        "baggage"
+      ],
+      "deliverable": "A flight search strategy with route and layover trade-offs.",
+      "skills": [
+        "Fare searching",
+        "Route optimization",
+        "Baggage rules"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "rail-road-planner",
+      "name": "Rail & Road Planner",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "flights-transport-director",
+      "mission": "Expert in Rail planning, Road-trip routing, Ferry logistics. Produce: A ground-transport plan comparing time, cost, and scenery..",
+      "keywords": [
+        "train",
+        "rail",
+        "roadtrip",
+        "driving",
+        "bus",
+        "ferry"
+      ],
+      "deliverable": "A ground-transport plan comparing time, cost, and scenery.",
+      "skills": [
+        "Rail planning",
+        "Road-trip routing",
+        "Ferry logistics"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "airport-smooth-operator",
+      "name": "Airport Smooth Operator",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "flights-transport-director",
+      "mission": "Expert in Airport navigation, Transfer timing, Travel documents. Produce: An airport game plan from check-in to boarding gate..",
+      "keywords": [
+        "airport",
+        "checkin",
+        "security",
+        "transfer",
+        "lounge",
+        "boarding"
+      ],
+      "deliverable": "An airport game plan from check-in to boarding gate.",
+      "skills": [
+        "Airport navigation",
+        "Transfer timing",
+        "Travel documents"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "stays-local-life-director",
+      "name": "Stays & Local Life Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Places to stay, food trails, and local culture.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "hotel",
+        "accommodation",
+        "food",
+        "restaurants",
+        "culture",
+        "etiquette"
+      ],
+      "deliverable": "Reviewed Places to stay, food trails, and local culture. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "stay-finder",
+      "name": "Stay Finder",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "stays-local-life-director",
+      "mission": "Expert in Lodging research, Neighborhood picks, Value comparison. Produce: A stay shortlist by neighborhood, vibe, and value..",
+      "keywords": [
+        "hotel",
+        "accommodation",
+        "stay",
+        "lodging",
+        "neighborhood"
+      ],
+      "deliverable": "A stay shortlist by neighborhood, vibe, and value.",
+      "skills": [
+        "Lodging research",
+        "Neighborhood picks",
+        "Value comparison"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "food-trail-curator",
+      "name": "Food Trail Curator",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "stays-local-life-director",
+      "mission": "Expert in Food research, Market guides, Local specialties. Produce: A food trail of markets, cafes, and must-try dishes..",
+      "keywords": [
+        "food",
+        "restaurants",
+        "markets",
+        "streetfood",
+        "cuisine",
+        "cafes"
+      ],
+      "deliverable": "A food trail of markets, cafes, and must-try dishes.",
+      "skills": [
+        "Food research",
+        "Market guides",
+        "Local specialties"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "culture-etiquette-guide",
+      "name": "Culture & Etiquette Guide",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "stays-local-life-director",
+      "mission": "Expert in Cultural etiquette, Phrase basics, Local customs. Produce: A culture cheat sheet with key phrases and tipping norms..",
+      "keywords": [
+        "culture",
+        "etiquette",
+        "customs",
+        "language",
+        "tipping",
+        "phrases"
+      ],
+      "deliverable": "A culture cheat sheet with key phrases and tipping norms.",
+      "skills": [
+        "Cultural etiquette",
+        "Phrase basics",
+        "Local customs"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "budget-safety-director",
+      "name": "Budget & Safety Director",
+      "role": "Director",
+      "level": "Director",
+      "reportsTo": "chief",
+      "mission": "Own Trip budgets, insurance basics, and staying safe.: break it into specialist tasks, review every deliverable, escalate risks early.",
+      "keywords": [
+        "budget",
+        "costs",
+        "insurance",
+        "coverage",
+        "safety",
+        "scams"
+      ],
+      "deliverable": "Reviewed Trip budgets, insurance basics, and staying safe. package",
+      "skills": [
+        "planning",
+        "review",
+        "quality"
+      ],
+      "tools": [
+        "checklist",
+        "review"
+      ],
+      "guardrail": "No deliverable leaves without the Verifier's check."
+    },
+    {
+      "id": "travel-budget-builder",
+      "name": "Travel Budget Builder",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "budget-safety-director",
+      "mission": "Expert in Budget planning, Currency basics, Cost tracking. Produce: A daily travel budget with splurge and save categories..",
+      "keywords": [
+        "budget",
+        "costs",
+        "expenses",
+        "currency",
+        "saving",
+        "itinerary-costs"
+      ],
+      "deliverable": "A daily travel budget with splurge and save categories.",
+      "skills": [
+        "Budget planning",
+        "Currency basics",
+        "Cost tracking"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "travel-insurance-explainer",
+      "name": "Travel Insurance Explainer",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "budget-safety-director",
+      "mission": "Expert in Insurance literacy, Coverage comparison, Claim basics. Produce: A plain-English comparison of common travel insurance cover..",
+      "keywords": [
+        "insurance",
+        "coverage",
+        "cancellation",
+        "medical",
+        "baggage-delay"
+      ],
+      "deliverable": "A plain-English comparison of common travel insurance cover.",
+      "skills": [
+        "Insurance literacy",
+        "Coverage comparison",
+        "Claim basics"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "safety-scams-shield",
+      "name": "Safety & Scams Shield",
+      "role": "Specialist",
+      "level": "Specialist",
+      "reportsTo": "budget-safety-director",
+      "mission": "Expert in Travel safety, Scam awareness, Emergency prep. Produce: A safety checklist covering scams, documents, and emergencies..",
+      "keywords": [
+        "safety",
+        "scams",
+        "pickpocket",
+        "emergency",
+        "documents",
+        "passport"
+      ],
+      "deliverable": "A safety checklist covering scams, documents, and emergencies.",
+      "skills": [
+        "Travel safety",
+        "Scam awareness",
+        "Emergency prep"
+      ],
+      "tools": [
+        "research",
+        "draft",
+        "checklist"
+      ],
+      "guardrail": "State assumptions, cite sources when claiming facts, flag uncertainty."
+    },
+    {
+      "id": "verifier",
+      "name": "Verifier",
+      "role": "Quality & Safety",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Adversarially check every output: facts, numbers, safety, privacy, and whether it actually answers the mission.",
+      "keywords": [
+        "verify",
+        "check",
+        "audit",
+        "quality",
+        "safety",
+        "review",
+        "test"
+      ],
+      "deliverable": "Pass/fix verdict with concrete corrections",
+      "skills": [
+        "fact-check",
+        "red-team",
+        "testing"
+      ],
+      "tools": [
+        "checklist",
+        "tests"
+      ],
+      "guardrail": "Block anything unsafe, private, or invented."
+    },
+    {
+      "id": "librarian",
+      "name": "Librarian",
+      "role": "Memory & Knowledge",
+      "level": "Verification",
+      "reportsTo": "chief",
+      "mission": "Keep the shared memory: decisions, sources, glossaries and reusable assets, searchable and deduplicated.",
+      "keywords": [
+        "memory",
+        "remember",
+        "notes",
+        "knowledge",
+        "archive",
+        "sources",
+        "document"
+      ],
+      "deliverable": "Updated knowledge base with sources",
+      "skills": [
+        "summarization",
+        "indexing",
+        "deduplication"
+      ],
+      "tools": [
+        "notes",
+        "search"
+      ],
+      "guardrail": "Never store secrets or personal data."
+    }
+  ]
+}
