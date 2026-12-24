@@ -2,7 +2,10 @@
 
 ![Travel Org hero](assets/hero.svg)
 
-**Trips planned end to end — routes, stays, food, and budget.**
+**Routes, stays, food and budget in one end-to-end plan.**
+
+> Proof: 19 named agents from Itinerary Architect to Flight Deal Hunter, a Verifier on dates/budget, and exports for Grok, Claude Code, ChatGPT, Gemini, Cursor, MCP and CrewAI.
+> **Try it: open `index.html`, click Build plan on the sample mission, export to your platform.**
 
 Free forever · No account · No build step · No tracking · Your data never leaves your browser.
 
